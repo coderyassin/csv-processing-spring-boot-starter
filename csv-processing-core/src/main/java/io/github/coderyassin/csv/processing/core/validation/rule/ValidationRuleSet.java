@@ -1,4 +1,4 @@
-package io.github.coderyassin.csv.processing.core.rule;
+package io.github.coderyassin.csv.processing.core.validation.rule;
 
 import io.github.coderyassin.csv.processing.core.model.FileType;
 

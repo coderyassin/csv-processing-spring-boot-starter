@@ -3,7 +3,7 @@ package io.github.coderyassin.csv.processing.core.model;
 import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
 
-public final class  CsvFormat {
+public final class CsvFormat {
 
     private final char delimiter;
     private final boolean hasHeader;

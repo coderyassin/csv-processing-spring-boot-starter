@@ -1,6 +1,7 @@
-package io.github.coderyassin.csv.processing.core.model;
+package io.github.coderyassin.csv.processing.core.processor;
 
-import io.github.coderyassin.csv.processing.core.rule.ValidationRuleSet;
+import io.github.coderyassin.csv.processing.core.model.CsvFormat;
+import io.github.coderyassin.csv.processing.core.validation.rule.ValidationRuleSet;
 
 import java.io.InputStream;
 import java.util.Objects;
