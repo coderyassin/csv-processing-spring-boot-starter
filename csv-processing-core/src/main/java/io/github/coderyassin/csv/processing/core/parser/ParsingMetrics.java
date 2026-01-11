@@ -1,4 +1,4 @@
-package io.github.coderyassin.csv.processing.core.engine;
+package io.github.coderyassin.csv.processing.core.parser;
 
 import java.time.Duration;
 

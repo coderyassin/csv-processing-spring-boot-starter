@@ -1,5 +1,6 @@
 package io.github.coderyassin.csv.processing.core.validation;
 
+import io.github.coderyassin.csv.processing.core.context.CsvValidationContext;
 import io.github.coderyassin.csv.processing.core.model.CsvLine;
 
 import java.io.IOException;

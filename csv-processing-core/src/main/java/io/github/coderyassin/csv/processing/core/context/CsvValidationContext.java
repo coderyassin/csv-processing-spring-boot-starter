@@ -1,7 +1,8 @@
-package io.github.coderyassin.csv.processing.core.validation;
+package io.github.coderyassin.csv.processing.core.context;
 
 import io.github.coderyassin.csv.processing.core.config.CsvParserConfig;
 import io.github.coderyassin.csv.processing.core.processor.CsvProcessingRequest;
+import io.github.coderyassin.csv.processing.core.validation.ValidationConfig;
 
 import java.io.BufferedReader;
 import java.io.IOException;

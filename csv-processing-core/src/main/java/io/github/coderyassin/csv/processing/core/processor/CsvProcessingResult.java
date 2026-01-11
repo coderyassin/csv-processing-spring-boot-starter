@@ -27,6 +27,10 @@ public final class CsvProcessingResult {
         this.fileValid = builder.fileValid;
     }
 
+    public static Builder builder(FileMetadata fileMetadata) {
+        return new Builder(fileMetadata);
+    }
+
     // =========================================================================
     // BUILDER PATTERN: Provides a fluent API for constructing immutable instances
     // =========================================================================
@@ -122,7 +126,7 @@ public final class CsvProcessingResult {
      * @return immutable list of line results
      */
     public List<LineResult> getLineResults() {
-        return Collections.unmodifiableList(lineResults);
+        return lineResults;
     }
 
     /**

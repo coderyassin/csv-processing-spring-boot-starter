@@ -3,6 +3,7 @@ package io.github.coderyassin.csv.processing.core.processor;
 import io.github.coderyassin.csv.processing.core.exception.CsvProcessingException;
 import io.github.coderyassin.csv.processing.core.exception.CsvValidationException;
 import io.github.coderyassin.csv.processing.core.model.LineResult;
+import org.jspecify.annotations.NonNull;
 
 /**
  * Defines the contract for processing CSV files in a modular, extensible system.
@@ -36,7 +37,7 @@ public interface CsvProcessor {
      *         (e.g., I/O errors, malformed CSV). Business validation errors should
      *         be captured in the returned result, not thrown as exceptions.
      */
-    CsvProcessingResult process(CsvProcessingRequest request);
+    CsvProcessingResult process(@NonNull CsvProcessingRequest request);
 
     /**
      * Checks if this processor supports the given request.

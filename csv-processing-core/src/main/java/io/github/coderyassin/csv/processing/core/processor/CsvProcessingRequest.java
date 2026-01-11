@@ -13,15 +13,17 @@ import java.util.Objects;
  * @author Yascode
  * @version 1.0
  */
-public final class CsvProcessingRequest {
+public final class CsvProcessingRequest<T> {
 
     private final InputStream csvInputStream;
     private final CsvFormat csvFormat;
+    private final CsvFormatSettings<T> formatSettings;
     private final ValidationRuleSet validationRuleSet;
 
     private CsvProcessingRequest(Builder builder) {
         this.csvInputStream = Objects.requireNonNull(builder.csvInputStream, "csvInputStream cannot be null");
         this.csvFormat = Objects.requireNonNull(builder.csvFormat, "csvFormat cannot be null");
+        this.formatSettings = Objects.requireNonNull(builder.formatSettings, "formatSettings cannot be null");
         this.validationRuleSet = builder.validationRuleSet;
     }
 
@@ -31,6 +33,10 @@ public final class CsvProcessingRequest {
 
     public CsvFormat getCsvFormat() {
         return csvFormat;
+    }
+
+    public CsvFormatSettings<T> getFormatSettings() {
+        return formatSettings;
     }
 
     public ValidationRuleSet getValidationRuleSet() {
@@ -73,9 +79,10 @@ public final class CsvProcessingRequest {
     /**
      * Builder for CsvProcessingRequest following the Builder pattern.
      */
-    public static final class Builder {
+    public static final class Builder<T> {
         private InputStream csvInputStream;
         private CsvFormat csvFormat;
+        private CsvFormatSettings<T> formatSettings;
         private ValidationRuleSet validationRuleSet;
 
         private Builder() {}
@@ -110,6 +117,11 @@ public final class CsvProcessingRequest {
          */
         public Builder validationRuleSet(ValidationRuleSet validationRuleSet) {
             this.validationRuleSet = validationRuleSet;
+            return this;
+        }
+
+        public Builder validationRuleSet(CsvFormatSettings<T> formatSettings) {
+            this.formatSettings = formatSettings;
             return this;
         }
 
